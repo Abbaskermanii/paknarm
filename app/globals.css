@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "AbarHigh";
+  src: url("/fonts/AbarHigh-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AbarHigh";
+  src: url("/fonts/AbarHigh-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AbarHigh";
+  src: url("/fonts/AbarHigh-Bold.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: rtl;
+  font-family: "AbarHigh", Arial, Helvetica, sans-serif;
+  background: #f7fbff;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #67e8f9;
+  color: #083344;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.dark-glass {
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.soft-shadow {
+  box-shadow: 0 22px 70px rgba(14, 116, 144, 0.13);
+}
+
+.card-shadow {
+  box-shadow: 0 18px 55px rgba(14, 116, 144, 0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #0284c7, #14b8a6, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.noise-bg {
+  background-image:
+    radial-gradient(
+      circle at 12% 10%,
+      rgba(125, 211, 252, 0.38),
+      transparent 26%
+    ),
+    radial-gradient(
+      circle at 88% 18%,
+      rgba(45, 212, 191, 0.28),
+      transparent 26%
+    ),
+    radial-gradient(
+      circle at 50% 55%,
+      rgba(186, 230, 253, 0.3),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 15% 85%,
+      rgba(165, 243, 252, 0.28),
+      transparent 26%
+    );
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(14, 116, 144, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(14, 116, 144, 0.07) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+
+.product-card {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 24px 70px rgba(14, 116, 144, 0.17);
+}
+
+.floating-ring {
+  animation: spin-slow 18s linear infinite;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.marquee {
+  animation: marquee 22s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0%);
+  }
+
+  to {
+    transform: translateX(50%);
+  }
+}
